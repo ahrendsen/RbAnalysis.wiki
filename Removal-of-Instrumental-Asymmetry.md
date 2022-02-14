@@ -24,15 +24,21 @@ I will speak more about each of these methods in turn below.
 I also want to note that each of these method will eventually incorporate normalizing to electron polarization in some way, but for now, we are ignoring the exact way in which that will occur. 
 
 # Chiral Difference method
+
+[D, 1.5 GHz, -9 V] - [L, 1.5 GHz, -9 V]
+
 This is the method which I have primarily been using when I have been displaying "Run Summary Data" such as shown below.
-![2022-01-19_chiralAsym_NoNormalization_average_lastTwoRemoved](https://user-images.githubusercontent.com/6043860/153938142-17acac78-3a46-4a01-8e38-7b00754b64a9.png)
+
+<img src="https://user-images.githubusercontent.com/6043860/153938142-17acac78-3a46-4a01-8e38-7b00754b64a9.png" width="300">
 
 The primary advantage of this method is that the bias and the pump laser detuning are the same for each measurement. 
 The only difference is the sample on which we are measuring the asymmetry.
 Where this method runs into difficulty is if the instrumental asymmetries are associated with the differences in the deposition of the chiral molecules.
 Because our D- and L- samples could have varying thicknesses of cysteine, this could result in a false asymmetry.
-The image below, though blurry, still reveals how there can be a visible difference between the two pins which I performed measurements on. 
-![IMG_20220126_203859266-COLLAGE](https://user-images.githubusercontent.com/6043860/153939465-8c5b86fe-abc0-4e73-9e09-13762be1e1fa.jpg)
+The image below, though blurry, still reveals how there can be a visible difference between the two pins which I performed measurements on.
+ 
+<img src="https://user-images.githubusercontent.com/6043860/153939465-8c5b86fe-abc0-4e73-9e09-13762be1e1fa.jpg" width="200">
+
 Note that white patches are clearly visible on the left pin, but are far less apparent on the right image.
 
 Unfortunately, my technique for addressing this issue on these data is to collect many measurements and average them.
@@ -41,5 +47,18 @@ We could also choose to collect more data to speak to the possible magnitude of 
 
 
 # On-Resonance Subtract Off-Resonance
+
+[D, 1.5 GHz, -9 V] - [D, 12 GHz, -9 V]
+
+This choice seems attractive after considering the chiral difference method because we don't have the same issue of a possibly different thickness of the layer of cysteine.
+The problem with this method is that we can readily observe an instrumental effect related to the detuning, and subtracting the off resonance data from the on-resonance data would seem to contribute more to an offset in our asymmetry measurement rather than reducing it. 
+Consider the data below, where the points are grouped by the frequency of the pump laser.
+
+<img src="https://user-images.githubusercontent.com/6043860/153945779-32511df4-e056-41a4-bc93-f42ab2df6a53.png" width='300'>
+
+Note that the 12 GHz data is at a very different asymmetry than the 1.5 GHz data.
+In this case, the 12 GHz data is much larger in magnitude, but other datasets have been collected where the off 1.5 GHz data has a higher asymmetry value than the 12 GHz data.
+
+
 
 
