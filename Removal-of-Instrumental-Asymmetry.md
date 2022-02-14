@@ -1,11 +1,11 @@
-# Introduction: 4 Possible Methods
+# 4 Possible Methods
 The asymmetry data which we collected has an instrumental asymmetry associated with it that varies from day-to-day as can be seen in the image below.
 ![allEligibleAssymetries](https://user-images.githubusercontent.com/6043860/153934447-f5506cf1-bcbc-4ed4-be22-aaac50858a3e.png)
 Look, for example, at the measurements immediately before and after the "12-15" line. 
 An even more extreme example is seen on the "01-20" line.
 The asymmetry we are trying to measure won't change value from day to day like that, so we need a way to remove the instrumental asymmetry which causes this shift from our measurement.
 
-Since the data we collected for these signal measurements also has a number of associated measurements which we expect to give us zero asymmetry, we should be able to subtract these from the signal measurements to remove the instrumental asymmetry. The issue is that we collected so many different kinds of background that there are many options for how to accomplish this.
+When I collected the above data I also collected data with the laser detuned and the target positively biased. We expect these configurations to give us zero asymmetry, so we should be able to subtract these from the signal measurements to remove the instrumental asymmetry. The issue is that we collected so many different kinds of background that there are many options for how to accomplish this.
 
 I see four different ways in which we could proceed.
  1. Take the "chiral difference." That is, calculate: 
@@ -23,7 +23,7 @@ I see four different ways in which we could proceed.
 I will speak more about each of these methods in turn below. 
 I also want to note that each of these method will eventually incorporate normalizing to electron polarization in some way, but for now, we are ignoring the exact way in which that will occur. 
 
-# Chiral Difference method
+## Chiral Difference method
 
 [D, 1.5 GHz, -9 V] - [L, 1.5 GHz, -9 V]
 
@@ -46,7 +46,7 @@ In the future, it could be more properly addressed by using a different depositi
 We could also choose to collect more data to speak to the possible magnitude of this issue by putting some of the pins on which we conducted our measurements on into the XPS machine and measure the concentration of sulfur on a few of the pins to see how much it varies.
 
 
-# On-Resonance Subtract Off-Resonance
+## On-Resonance Subtract Off-Resonance
 
 [D, 1.5 GHz, -9 V] - [D, 12 GHz, -9 V]
 
@@ -59,7 +59,7 @@ Consider the data below, where the points are grouped by the frequency of the pu
 Note that the 12 GHz data is at a very different asymmetry than the 1.5 GHz data.
 In this case, the 12 GHz data is much larger in magnitude, but other datasets have been collected where the off 1.5 GHz data has a higher asymmetry value than the 12 GHz data.
 
-# Negative Bias Subtract Positive Bias
+## Negative Bias Subtract Positive Bias
 
 [D, 1.5 GHz, -9 V] - [D, 1.5 GHz, +54 V]
 
@@ -68,4 +68,13 @@ By subtracting the background this way, we would then have two data points we co
 One at a high electron polarization and another at a low electron polarization. 
 A drawback is that the pin being biased to different potentials means that the electron beam path would be modified and the beam could be incident on different spots on the chiral target.
 
+## Chiral Target Minus Faraday Cup
 
+[D, 1.5 GHz, -9 V] - [FD, 1.5 GHz, -9 V]
+
+This method gives us the most flexibility, because we can investigate subtract the Faraday cup from any combination of the pump laser detuning and target bias. We assumed that we wouldn't observe an asymmetry when we had a positive bias on the sample, but whether or not that is true could perhaps be determined by subtracting the Faraday cup asymmetry because there is no chiral molecule to influence the measurement on that detector. 
+
+# Concluding thoughts
+ - Could try to find correlations between instrumental asymmetry and any of the data collection methods.
+ - Could combine methods.
+ - Need to decide how to average values (include existing error bars, or throw out and re-determine based on scatter in data).
