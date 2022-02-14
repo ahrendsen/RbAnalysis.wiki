@@ -59,6 +59,13 @@ Consider the data below, where the points are grouped by the frequency of the pu
 Note that the 12 GHz data is at a very different asymmetry than the 1.5 GHz data.
 In this case, the 12 GHz data is much larger in magnitude, but other datasets have been collected where the off 1.5 GHz data has a higher asymmetry value than the 12 GHz data.
 
+# Negative Bias Subtract Positive Bias
 
+[D, 1.5 GHz, -9 V] - [D, 1.5 GHz, +54 V]
+
+This method has a certain draw in light of the 12 GHz data not having zero polarization. 
+By subtracting the background this way, we would then have two data points we could use to try to observe an asymmetry.
+One at a high electron polarization and another at a low electron polarization. 
+A drawback is that the pin being biased to different potentials means that the electron beam path would be modified and the beam could be incident on different spots on the chiral target.
 
 
