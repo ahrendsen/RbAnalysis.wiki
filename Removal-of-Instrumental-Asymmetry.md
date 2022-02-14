@@ -1,3 +1,4 @@
+# Introduction: 4 Possible Methods
 The asymmetry data which we collected has an instrumental asymmetry associated with it that varies from day-to-day as can be seen in the image below.
 ![allEligibleAssymetries](https://user-images.githubusercontent.com/6043860/153934447-f5506cf1-bcbc-4ed4-be22-aaac50858a3e.png)
 Look, for example, at the measurements immediately before and after the "12-15" line. 
