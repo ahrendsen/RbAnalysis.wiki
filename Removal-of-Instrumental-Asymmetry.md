@@ -39,7 +39,7 @@ The image below, though blurry, still reveals how there can be a visible differe
  
 <img src="https://user-images.githubusercontent.com/6043860/153939465-8c5b86fe-abc0-4e73-9e09-13762be1e1fa.jpg" width="200">
 
-Note that white patches are clearly visible on the left pin, but are far less apparent on the right image.
+Note that white patches are clearly visible on the left pin, but are far less apparent on the right image. And not just because the image is more blurry on the right. I could show a video that would make this apparent.
 
 Unfortunately, my technique for addressing this issue on these data is to collect many measurements and average them.
 In the future, it could be more properly addressed by using a different deposition method that is more reproducible.
@@ -75,6 +75,12 @@ A drawback is that the pin being biased to different potentials means that the e
 This method gives us the most flexibility, because we can investigate subtract the Faraday cup from any combination of the pump laser detuning and target bias. We assumed that we wouldn't observe an asymmetry when we had a positive bias on the sample, but whether or not that is true could perhaps be determined by subtracting the Faraday cup asymmetry because there is no chiral molecule to influence the measurement on that detector. 
 
 # Concluding thoughts
- - Could try to find correlations between instrumental asymmetry and any of the data collection methods.
- - Could combine methods.
- - Need to decide how to average values (include existing error bars, or throw out and re-determine based on scatter in data).
+The Chiral Target Minus Faraday Cup seems like the best method to apply to our analysis. 
+The faraday cup asymmetry value follows the asymmetries that are measured on the chiral targets, despite it not having any chiral molecules deposited on it. It should therefore remove a sizeable portion of the instrumental asymmetries that exist in the system, without worry of any residual polarization or energetic secondary electrons escaping the +54 V bias.
+Finally, after removing subtracting the faraday cup asymmetry, the difference between the detectors should be taken, as this should remove any additional instrumental asymmetries that could remain and roughly double the signal if it exists. 
+
+As an alternative, I think it would be a reasonable approach to use our datasets which we've decided are not the optimal configuration as a trial bed. 
+Here we can search for correlations between the instrumental asymmetries (tuned vs. detuned) and the overall drift from day to day.
+More in-depth analysis of this data and additional data collected would certainly benefit from a better understanding of the source of the variation in the measurements. 
+
+Finally, we need to decide what is the best method for determining the error associated with the aggregate of all of this data. Based on the variation in the raw asymmetry from day to day, I think we don't have a good understanding of the source of our errors, so we should implement a method in which we use the scatter in our datapoints to determine the size of the error bar.
