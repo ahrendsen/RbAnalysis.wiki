@@ -67,6 +67,7 @@ This method has a certain draw in light of the 12 GHz data not having zero polar
 By subtracting the background this way, we would then have two data points we could use to try to observe an asymmetry.
 One at a high electron polarization and another at a low electron polarization. 
 A drawback is that the pin being biased to different potentials means that the electron beam path would be modified and the beam could be incident on different spots on the chiral target.
+Additionally, we can't be sure that we won't observe an asymmetry with a positive bias, though our best understanding of the physics of the situation indicates that this is the case.
 
 ## Chiral Target Minus Faraday Cup
 
